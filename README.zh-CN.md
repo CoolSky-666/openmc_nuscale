@@ -3,7 +3,7 @@
 [![English](https://img.shields.io/badge/lang-en-blue.svg)](README.md)
 [![简体中文](https://img.shields.io/badge/lang-zh--CN-green.svg)](README.zh-CN.md)
 
-本仓库用于复现/对比 NuScale 基准题的部分结果：从参考 Excel 重新绘制论文图像、读取 OpenMC 输出（statepoint）并与参考解做相对误差分析。
+本仓库用于复现/对比 NuScale 基准题的部分结果：从参考 Excel 重新绘制论文图像、读取 OpenMC 输出（statepoint）并与参考解做相对误差分析。有Offical的ENDF数据库与OpenMC的ENDF数据，换用之后精度提升也不是特别明显。
 
 ---
 
